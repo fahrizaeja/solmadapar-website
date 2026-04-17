@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posko Aduan Masyarakat | Layanan Pengaduan Terpercaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="icon">📢</span>
+                <span class="text">Posko-aduan<strong> SOLMADAPAR</strong></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#laporan" class="btn-sm">Buat Laporan</a></li>
+                <li><a href="#tracking">Cek Status</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="beranda" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Suara Anda, <span>Perubahan</span> Kita.</h1>
+                <p>Laporkan kendala di lingkungan Anda dengan cepat dan transparan. Kami siap mendengarkan dan bertindak
+                    demi masyarakat yang lebih baik.</p>
+                <div class="hero-btns">
+                    <a href="#laporan" class="btn btn-primary">Lapor Sekarang</a>
+                    <a href="#tracking" class="btn btn-outline">Lihat Status</a>
+                </div>
+                <div class="stats">
+                    <div class="stat-item">
+                        <strong>150+</strong>
+                        <span>Laporan Selesai</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>24 Jam</strong>
+                        <span>Respon Cepat</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>100%</strong>
+                        <span>Transparan</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img id="main-hero-img" src="hero-image.png" alt="Community Support Illustration">
+            </div>
+        </div>
+    </header>
+
+    <section id="tentang" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Alur Pengaduan</h2>
+                <p>Mudah, Cepat, dan Terpantau.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3>Tulis Laporan</h3>
+                    <p>Laporkan keluhan atau aspirasi Anda dengan detail yang jelas dan akurat.</p>
+                </div>
+                <div class="feature-card active">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Verifikasi</h3>
+                    <p>Laporan akan diverifikasi dan diteruskan ke instansi terkait dalam waktu singkat.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛠️</div>
+                    <h3>Tindak Lanjut</h3>
+                    <p>Instansi akan menindaklanjuti dan memproses laporan sesuai kebutuhan di lapangan.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>Selesai</h3>
+                    <p>Laporan Anda selesai ditangani dan Anda dapat memberikan feedback layanan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="laporan" class="report-section">
+        <div class="container narrow">
+            <div class="glass-card">
+                <div class="section-header">
+                    <h2>Buat Laporan Baru</h2>
+                    <p>Pastikan data yang Anda berikan adalah benar.</p>
+                </div>
+                <form id="complaintForm" class="modern-form">
+                    <div class="form-group">
+                        <label for="fullName">Nama Lengkap</label>
+                        <input type="text" id="fullName" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email / WhatsApp</label>
+                            <input type="text" id="contact" placeholder="Email atau nomor HP" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="category">Kategori Laporan</label>
+                            <select id="category" required>
+                                <option value="">Pilih Kategori</option>
+                                <option value="Infrastruktur">Infrastruktur</option>
+                                <option value="Layanan Publik">Layanan Publik</option>
+                                <option value="Keamanan">Keamanan</option>
+                                <option value="Kebersihan">Kebersihan</option>
+                                <option value="Lainnya">Lainnya</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="location">Lokasi Kejadian</label>
+                        <input type="text" id="location" placeholder="Kecamatan/Kelurahan/Jalan" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="description">Isi Laporan / Keluhan</label>
+                        <textarea id="description" rows="5" placeholder="Jelaskan secara detail..." required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="file-upload">
+                            <input type="file" id="attachment" accept="image/*">
+                            <span>📎 Lampirkan Foto (Opsional)</span>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Kirim Laporan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="tracking" class="tracking-section">
+        <div class="container narrow">
+            <div class="tracking-card">
+                <h2>Lacak Status Laporan</h2>
+                <p>Masukkan ID Tracking yang Anda terima saat mengirim laporan.</p>
+                <div class="search-bar">
+                    <input type="text" id="trackingId" placeholder="Contoh: AD20240330XXXX">
+                    <button id="trackBtn" class="btn btn-primary">Cari</button>
+                </div>
+                <div id="trackingResult" class="tracking-result hidden">
+                    <!-- Results will be injected here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <div class="logo">
+                    <span class="icon">📢</span>
+                    <span class="text">Posko<strong>Aduan</strong></span>
+                </div>
+                <p>Melayani dengan Integritas dan Transparansi untuk Masyarakat yang Lebih Maju.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Tautan Cepat</h4>
+                <ul>
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#tentang">Alur Laporan</a></li>
+                    <li><a href="#laporan">Buat Aduan</a></li>
+                    <li><a href="#tracking">Cek Status</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Kontak</h4>
+                <p>📍 SEPAKAT 2 Sekretariat SOLMADAPAR</p>
+                <p>📞 021-1234-5678</p>
+                <p>✉️ info@posko-aduan.go.id</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Posko Aduan Masyarakat. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
